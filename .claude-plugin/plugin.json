@@ -1,0 +1,16 @@
+{
+  "name": "miniapp-optimize",
+  "version": "0.1.0",
+  "description": "Analyze a Telegram Mini App (Next.js) for UX/performance issues and apply proven fixes from a curated playbook (429/debounce, keep-alive tabs, skeletons, image fade-in, WebP media, micro-animations, and more).",
+  "author": {
+    "name": "MrDea1h"
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "telegram-mini-app",
+    "nextjs",
+    "performance",
+    "ux"
+  ]
+}
